@@ -1,0 +1,15 @@
+{
+  "folder": "study/trinal",
+  "steps": 160,
+  "pairs": 320,
+  "batch": 2048,
+  "updates": 1,
+  "history": 8,
+  "seed": 731,
+  "state": "full",
+  "kind": "trinal",
+  "init": null,
+  "lr": 0.0003,
+  "save": 40,
+  "threads": 2
+}

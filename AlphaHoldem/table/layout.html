@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>River Room • AlphaHoldem</title><style>/*STYLE*/</style></head>
+<body>
+<header><div class="brand"><svg viewBox="0 0 48 48" width="42" fill="currentColor"><path d="M24 2C20 10 4 16 4 28c0 10 12 15 18 5-1 5-3 9-7 12h18c-4-3-6-7-7-12 6 10 18 5 18-5C44 16 28 10 24 2Z"/><path d="M13 25Q18 20 24 25T36 25M14 30Q19 25 24 30T35 30" stroke="#11191f" stroke-width="2.2" fill="none"/></svg><div>River Room<small>ALPHAHOLDEM</small></div></div>
+<div class="title">Heads-up Hold’em <span>50 / 100</span></div>
+<div class="tools"><button id="sound" aria-label="Toggle sound" title="Sound" aria-pressed="false"></button><button id="help" aria-label="How to play" title="How to play">?</button></div></header>
+<main><section class="play">
+<div class="arena">
+<div class="felt"><div class="inlay"></div></div>
+<div class="seat opponent"><div id="botCards" class="cards"></div>
+<div class="nameplate"><div class="portrait" id="portrait"></div><div><b id="botName"></b><strong id="botStack"></strong></div></div></div>
+<div class="bet top" id="botBet"></div>
+<div class="center"><div id="pot"></div><div id="board" class="cards"></div>
+<div id="message" role="status" aria-live="polite"></div></div>
+<div class="bet bottom" id="myBet"></div>
+<div class="seat hero"><div id="myCards" class="cards"></div><div class="nameplate"><div class="portrait human"><svg width="36" height="36" viewBox="0 0 44 44" fill="#f4dec1"><circle cx="22" cy="15" r="8"/><path d="M7 38Q9 24 22 25T37 38Z"/></svg></div><div><b>You</b><strong id="myStack"></strong></div></div></div>
+<div id="dealer" title="Dealer / small blind">D</div>
+</div>
+<div class="controls">
+<div id="betting"><div class="sizebar"><div id="presets"></div><div class="slider"><input type="range" id="size" aria-label="Bet size"><input type="number" id="amount" aria-label="Total bet on this street" step="1"></div></div>
+<div class="actions"><button id="fold">Fold</button><button id="call">Call</button><button id="raise">Raise</button></div></div>
+<div id="settled" hidden><div><strong id="outcome"></strong><small id="reason"></small></div><button id="next">Next hand</button></div>
+</div>
+</section>
+<aside>
+<div class="panel"><label for="model">OPPONENT</label><div class="select"><select id="model"></select></div>
+<p id="bio"></p></div>
+<div class="panel stats"><div class="line"><h2>Session</h2><button id="reset">Reset</button></div><div class="numbers"><div>Hands <b id="count">0</b></div><div>Won <b id="wins">0</b></div><div>Net chips <b id="net">0</b></div></div></div>
+<div class="panel history"><div class="line"><h2>Hand history</h2><select id="handSelect" aria-label="Select hand"></select></div>
+<div id="log"></div></div>
+</aside>
+</main>
+<dialog id="dialog"><div class="line"><h2 id="dialogTitle"></h2><button id="close" aria-label="Close">×</button></div><div id="info"></div>
+<div class="dialogBtns"><button id="cancel">Cancel</button><button id="confirm">Continue</button></div></dialog>
+<script>const models=/*MODELS*/;/*ENGINE*/
+/*UI*/</script></body></html>

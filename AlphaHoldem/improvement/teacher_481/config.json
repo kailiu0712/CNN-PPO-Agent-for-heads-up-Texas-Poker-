@@ -1,0 +1,18 @@
+{
+  "folder": "improvement\\teacher_481",
+  "steps": 128,
+  "pairs": 320,
+  "batch": 2048,
+  "updates": 1,
+  "history": 8,
+  "seed": 481,
+  "state": "full",
+  "kind": "trinal",
+  "init": null,
+  "lr": 0.0001,
+  "save": 32,
+  "threads": 1,
+  "teacher": "improvement\\imitation.pt",
+  "post": false,
+  "diverse": false
+}

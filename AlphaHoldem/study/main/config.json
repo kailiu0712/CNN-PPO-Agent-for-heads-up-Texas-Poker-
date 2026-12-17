@@ -1,0 +1,15 @@
+{
+  "folder": "study/main",
+  "steps": 512,
+  "pairs": 640,
+  "batch": 2048,
+  "updates": 2,
+  "history": 8,
+  "seed": 2026,
+  "state": "full",
+  "kind": "trinal",
+  "init": "scale/wide_extended/last.pt",
+  "lr": 5e-05,
+  "save": 32,
+  "threads": 2
+}

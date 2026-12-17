@@ -1,0 +1,20 @@
+{
+  "folder": "river_trials\\2447",
+  "steps": 128,
+  "pairs": 384,
+  "batch": 2048,
+  "updates": 1,
+  "history": 8,
+  "seed": 2447,
+  "state": "full",
+  "kind": "trinal",
+  "init": "study/main/256.pt",
+  "lr": 5e-05,
+  "save": 16,
+  "threads": 1,
+  "teacher": "study/main/256.pt",
+  "post": false,
+  "diverse": false,
+  "anchor_kl": 0.08,
+  "mixed": true
+}

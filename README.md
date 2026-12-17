@@ -1,3 +1,9 @@
+## AlphaHP branch
+
+[AlphaHoldem project and setup](AlphaHoldem/README.md) | [River 256 results](AlphaHoldem/river_trials/results.md) | [Performance](AlphaHoldem/river_trials/performance.png) | [Opening hands](AlphaHoldem/river_trials/opening.png)
+
+To play offline, download [RiverRoom.html](AlphaHoldem/RiverRoom.html) and open it in a browser. Run the research scripts from the AlphaHoldem directory. The original application is documented below.
+
 # Texas Hold'em PPO Agent
 
 Reinforcement learning project implementing **PPO (Proximal Policy Optimization)** for heads-up Texas Hold'em poker using PettingZoo. The current codebase trains agents through a **three-stage curriculum**, supports **stage-wise random search**, and includes **Gradio UIs** for local play and Hugging Face Spaces deployment.
